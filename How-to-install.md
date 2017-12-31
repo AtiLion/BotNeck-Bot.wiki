@@ -11,7 +11,7 @@ The plugin is installed the same as any other plugin.
 
 That's it! You now have the self-bot installed to your discord client. It will launch along with discord so you won't have to run any external executables or anything like that!
 
-If you are new to the bot it is also recommended you use the **How to use** page to learn how to use the bot and information on included commands.
+If you are new to the bot it is also recommended you use the [**How to use**](https://github.com/AtiLion/BotNeck-Bot/wiki/How-to-use) page to learn how to use the bot and information on included commands.
 
 ***
 
