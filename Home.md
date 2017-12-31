@@ -44,4 +44,4 @@ For more specific view of the API and internals I would suggest checking the **A
 
 ## Usage and Installing
 
-To find out how to use the bot and how to install modules and the bot itself please visit the [**How to install**](https://github.com/AtiLion/BotNeck-Bot/wiki/How-to-install) and **How to use** pages for detailed and short tutorials on installation and usage of the bot.
+To find out how to use the bot and how to install modules and the bot itself please visit the [**How to install**](https://github.com/AtiLion/BotNeck-Bot/wiki/How-to-install) and [**How to use**](https://github.com/AtiLion/BotNeck-Bot/wiki/How-to-use) pages for detailed and short tutorials on installation and usage of the bot.
