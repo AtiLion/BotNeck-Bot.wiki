@@ -15,6 +15,12 @@ If you are new to the bot it is also recommended you use the **How to use** page
 
 ***
 
+## Installing the BotNeck modules
+
+BotNeck modules install the same as [**plugins to BetterDiscord**](https://github.com/AtiLion/BotNeck-Bot/wiki/How-to-install#installing-the-plugin) however instead of placing the module into the [**plugins folder**](https://github.com/AtiLion/BotNeck-Bot/wiki/How-to-install#where-can-i-find-my-betterdiscord-plugins-folder) you place them into the **BotNeck_Modules** folder. Which is located inside the plugins folder for BetterDiscord.
+
+***
+
 ## Where can I find my BetterDiscord plugins folder?
 
 For Windows the folder can be found on this path: %appdata%\BetterDiscord\plugins
