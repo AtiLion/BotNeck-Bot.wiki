@@ -38,7 +38,7 @@ Some features useful for developers:
 * Integrated and easy to use configuration
 * Storing previous message ID for easy editing and async messages
 
-For more specific view of the API and internals I would suggest checking the **API for developers** page which includes a more in-depth explanation of the API and functionality.
+For more specific view of the API and internals I would suggest checking the [**API for developers**](https://github.com/AtiLion/BotNeck-Bot/wiki/API-for-developers) page which includes a more in-depth explanation of the API and functionality.
 
 ***
 
