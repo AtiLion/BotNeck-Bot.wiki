@@ -1,7 +1,7 @@
 # BotNeck Bot
 
 Welcome to BotNeck Bot!
-This is a free and open source self-bot designed to work as a plugin for **BetterDiscord**. It works exactly like a self-bot, you enter a command and send the message containing the command.
+This is a free and open source self-bot designed to work as a plugin for [**BetterDiscord**](https://github.com/Jiiks/BetterDiscordApp). It works exactly like a self-bot, you enter a command and send the message containing the command.
 
 ***
 
@@ -44,4 +44,4 @@ For more specific view of the API and internals I would suggest checking the **A
 
 ## Usage and Installing
 
-To find out how to use the bot and how to install modules and the bot itself please visit the **How to install** and **How to use** pages for detailed and short tutorials on installation and usage of the bot.
+To find out how to use the bot and how to install modules and the bot itself please visit the [**How to install**](https://github.com/AtiLion/BotNeck-Bot/wiki/How-to-install) and **How to use** pages for detailed and short tutorials on installation and usage of the bot.
