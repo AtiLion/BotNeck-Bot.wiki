@@ -12,3 +12,10 @@ The plugin is installed the same as any other plugin.
 That's it! You now have the self-bot installed to your discord client. It will launch along with discord so you won't have to run any external executables or anything like that!
 
 If you are new to the bot it is also recommended you use the **How to use** page to learn how to use the bot and information on included commands.
+
+***
+
+## Where can I find my BetterDiscord plugins folder?
+
+For Windows the folder can be found on this path: %appdata%\BetterDiscord\plugins
+For OS X the folder can be found on this path: ~/Library/Preferences/BetterDiscord/plugins
